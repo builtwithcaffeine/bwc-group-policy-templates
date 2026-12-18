@@ -1,2 +1,2 @@
-# bwc-group-policy-templatees
-Active Directory - Group Policy Templates
+# BWC: Group Policy Templates
+
